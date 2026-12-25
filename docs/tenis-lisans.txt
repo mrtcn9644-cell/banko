@@ -1,0 +1,4 @@
+tenis.html, tenis-veri.json and tenis-h2h.json contain data derived from the tennis match databases by Jeff Sackmann / Tennis Abstract
+https://github.com/JeffSackmann/tennis_atp - https://github.com/JeffSackmann/tennis_wta
+Licence: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Changes: ratings, form counts, head-to-head records and model weights were computed from the match lists. These derived data are offered under the same licence.
